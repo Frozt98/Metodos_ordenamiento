@@ -1,6 +1,6 @@
 package metodo_merge_sort;
 
-public class MergeSort {
+public class Mergesort {
 
     public static void mergeSort(int[] arreglo, int izquierda, int derecha) {
 

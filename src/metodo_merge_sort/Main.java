@@ -13,7 +13,7 @@ public class Main {
             numeros[i] = random.nextInt(1000000);
         }
 
-        MergeSort metodo = new MergeSort();
+        Mergesort metodo = new Mergesort();
 
         System.out.println("Datos generados");
 
